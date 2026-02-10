@@ -1,7 +1,7 @@
 # Linux Server Hardening & Secure Configuration
 
 ## Overview
-This project demonstrates Linux server hardening using Ubuntu. The objective is to secure the system by reducing vulnerabilities and applying security configurations.
+This task demonstrates Linux server hardening using Ubuntu. The objective is to secure the system by reducing vulnerabilities and applying security configurations.
 
 ## Tools Used
 - Ubuntu Linux
